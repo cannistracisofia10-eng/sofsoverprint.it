@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Overprint Sofia | Portfolio</title>
+    <style>
+        body {
+            background-color: #1A1B41; /* Il tuo blu notte */
+            color: #00D1C1; /* Il tuo verde acqua */
+            font-family: sans-serif; /* Poi metteremo il tuo font */
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .header {
+            position: relative;
+            height: 300px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .overprint {
+            color: #00D1C1;
+            font-size: 80px;
+            font-weight: bold;
+            position: absolute;
+            mix-blend-mode: multiply; /* EFFETTO OVERPRINT! */
+            left: 45%;
+        }
+        .sofia {
+            color: #FF007A; /* Il tuo fucsia */
+            font-size: 80px;
+            font-weight: bold;
+            position: absolute;
+            mix-blend-mode: multiply;
+            left: 50%;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 50px;
+            width: 90%;
+        }
+        .project-card {
+            border: 2px solid #00D1C1;
+            padding: 10px;
+            transition: 0.3s;
+        }
+        .project-card:hover {
+            border-color: #FF007A;
+            transform: scale(1.05);
+        }
+        img { width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="overprint">overprint</div>
+        <div class="sofia">Sofia</div>
+    </div>
+    
+    <div class="gallery">
+        <div class="project-card">
+            <img src="progetto1.jpg" alt="Cretive Hero">
+            <p>OUTPUT_01: CRETIVE HERO</p>
+        </div>
+        </div>
+</body>
+</html>
